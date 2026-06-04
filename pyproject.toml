@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zkml-honest-demo"
+version = "0.1.0"
+description = "An honest, small-net demonstrator of zero-knowledge proof-of-inference, showing where scalable zkML hits the wall."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+keywords = ["zkml", "zero-knowledge", "verifiable-inference", "cryptography", "machine-learning"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
